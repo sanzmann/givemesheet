@@ -1,4 +1,4 @@
-# givemesheet
+# givemesheet (incomplete)
 
 유튜브 링크를 넣으면 피아노 악보(초안)를 자동으로 생성해주는 오픈소스 도구입니다.
 
